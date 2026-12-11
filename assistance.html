@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Assistance – VELO SPEED</title><meta name="description" content="Aide et contact pour l'application VELO SPEED."><meta name="theme-color" content="#060807"><link rel="icon" href="icone.png"><link rel="apple-touch-icon" href="icone.png"><style>
+:root{--bg:#060807;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.08);--txt:#eef3ef;--mut:#93a097;--g:#b6ff2e;--r:#ff3b30;--o:#ff8a00}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:17px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20% -10% auto;height:90vh;background:radial-gradient(ellipse at 30% 0%,rgba(182,255,46,.18),transparent 60%),radial-gradient(ellipse at 85% 10%,rgba(255,90,0,.10),transparent 55%);pointer-events:none;z-index:-1}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.disp{font-family:"Avenir Next Condensed","Barlow Condensed","Roboto Condensed","Arial Narrow",sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.5px;line-height:1}
+.g{color:var(--g);text-shadow:0 0 24px rgba(182,255,46,.45)}
+nav.top{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(6,8,7,.72);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt);font-size:24px}
+.brand img{width:36px;height:36px;border-radius:9px;box-shadow:0 0 18px rgba(182,255,46,.35)}
+.links a{color:var(--mut);text-decoration:none;font-size:15px;margin-left:22px;transition:color .2s}
+.links a:hover,.links a.on{color:var(--g)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:70px 0 40px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(182,255,46,.35);color:var(--g);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;background:rgba(182,255,46,.06)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 10px var(--g)}
+h1.disp{font-size:clamp(56px,9vw,104px);margin:18px 0 14px}
+.lead{font-size:20px;color:#cfd8d2;max-width:30ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:14px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.p{background:var(--g);color:#071000;box-shadow:0 8px 30px rgba(182,255,46,.35)}
+.btn.s{border:1px solid var(--line);color:var(--txt);background:var(--card)}
+.phones{position:relative;height:560px}
+.phone{position:absolute;width:250px;border-radius:38px;padding:9px;background:linear-gradient(160deg,#2a2f2c,#0d0f0e);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.07)}
+.phone img{display:block;width:100%;border-radius:30px}
+.phone.a{left:6%;top:0;transform:rotate(-6deg);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(182,255,46,.22),0 0 0 1px rgba(255,255,255,.07)}
+.phone.b{right:4%;top:60px;transform:rotate(6deg);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(255,80,0,.22),0 0 0 1px rgba(255,255,255,.07)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin:30px 0 90px}
+.stats div{background:#0a0d0b;padding:22px;text-align:center}
+.stats b{display:block;font-size:40px}.stats span{color:var(--mut);font-size:14px}
+section.wrap{margin-bottom:90px}
+h2.disp{font-size:clamp(38px,5vw,56px);margin-bottom:12px}
+.sub{color:var(--mut);max-width:56ch;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(182,255,46,.35)}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(182,255,46,.1);color:var(--g);margin-bottom:14px}
+.ico svg{width:24px;height:24px}
+.card h3{font-size:18px;margin-bottom:6px}.card p{color:var(--mut);font-size:15px}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.theme{border-radius:24px;padding:30px;border:1px solid var(--line);position:relative;overflow:hidden;min-height:200px;padding-bottom:64px}
+.theme.perf{background:radial-gradient(circle at 90% 10%,rgba(182,255,46,.25),transparent 55%),#0a0d0b}
+.theme.race{background:radial-gradient(circle at 90% 10%,rgba(255,70,0,.30),transparent 55%),#0d0a09}
+.theme h3{font-size:clamp(30px,7vw,44px);margin-bottom:8px;overflow-wrap:anywhere}.theme p{color:#c9d2cc}
+.theme .bar{position:absolute;left:30px;right:30px;bottom:28px;height:8px;border-radius:9px}
+.perf .bar{background:linear-gradient(90deg,#3d8b00,var(--g));box-shadow:0 0 18px rgba(182,255,46,.6)}
+.race .bar{background:linear-gradient(90deg,var(--r),var(--o));box-shadow:0 0 18px rgba(255,90,0,.6)}
+.priv{display:flex;gap:26px;align-items:center;background:linear-gradient(135deg,rgba(182,255,46,.10),rgba(182,255,46,.02));border:1px solid rgba(182,255,46,.25);border-radius:24px;padding:34px}
+.priv .shield{flex:none;width:78px;height:78px;border-radius:22px;background:rgba(182,255,46,.12);display:grid;place-items:center;color:var(--g)}
+.priv .shield svg{width:40px;height:40px}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--mut)}footer a:hover{color:var(--g)}
+/* pages secondaires */
+.page-hero{padding:64px 0 30px}
+.page-hero h1.disp{font-size:clamp(46px,7vw,78px)}
+.page-hero .lead{max-width:60ch}
+.tldr{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0 50px}
+.tldr div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;font-size:15px}
+.tldr b{display:block;color:var(--g);font-size:13px;text-transform:uppercase;letter-spacing:.6px;margin-bottom:4px}
+.doc>*{max-width:760px}
+.doc h2{font-size:22px;margin:38px 0 10px;display:flex;align-items:center;gap:10px}
+.doc h2:before{content:"";width:6px;height:22px;border-radius:3px;background:var(--g);box-shadow:0 0 10px var(--g)}
+.doc p,.doc li{color:#cfd8d2}.doc ul{padding-left:22px;margin-top:8px}.doc li{margin:6px 0}
+.doc em{color:var(--txt);font-style:normal;background:rgba(255,255,255,.06);padding:1px 6px;border-radius:6px;font-size:15px}
+.mut{color:var(--mut);font-size:14px}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(135deg,rgba(182,255,46,.12),rgba(182,255,46,.02));border:1px solid rgba(182,255,46,.28);border-radius:22px;padding:28px;margin:30px 0 50px}
+.contact h3{font-size:22px}.contact p{color:var(--mut)}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:12px;transition:border-color .2s}
+details[open]{border-color:rgba(182,255,46,.35)}
+summary{cursor:pointer;list-style:none;padding:20px 22px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--g);font-size:26px;font-weight:300;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 22px 20px;color:#c4cec8}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:40px}.phones{height:470px;max-width:420px;margin:0 auto;width:100%}.phone{width:200px}.grid{grid-template-columns:1fr 1fr}.stats,.tldr{grid-template-columns:1fr 1fr}.themes{grid-template-columns:1fr}.links a{margin-left:14px}}
+@media(max-width:560px){.brand{font-size:20px}.brand img{width:30px;height:30px}.links a{font-size:14px;margin-left:12px}.links a.hide{display:none}.stats{margin-bottom:60px}.priv{padding:24px}.priv h2{font-size:32px!important}body{overflow-x:hidden}.grid{grid-template-columns:1fr}.priv{flex-direction:column;align-items:flex-start}.links a.hide{display:none}.phone{width:170px}.phones{height:400px}}
+</style></head><body>
+<nav class="top"><div class="wrap"><a class="brand disp" href="index.html"><img src="icone.png" alt="">Velo <span class="g">Speed</span></a><div class="links"><a class="hide" href="index.html">Accueil</a><a class=" on" href="assistance.html">Assistance</a><a class="" href="confidentialite.html">Confidentialité</a></div></div></nav>
+
+<header class="wrap page-hero"><span class="pill"><i></i>Assistance</span><h1 class="disp" style="margin-top:16px">Besoin <span class="g">d'aide ?</span></h1><p class="lead">Les réponses aux questions les plus fréquentes, et un contact direct si besoin.</p></header>
+<main class="wrap doc">
+<div class="contact" style="margin-top:0"><div><h3>Écrivez-nous</h3><p>Indiquez le modèle de votre iPhone et sa version d'iOS.</p></div><a class="btn p" href="mailto:velospeed.app@gmail.com">velospeed.app@gmail.com</a></div>
+<h2>Questions fréquentes</h2><div style="margin-top:16px"><details><summary>La vitesse reste à 0 ou « Recherche GPS » s'affiche</summary><p>Vérifiez que la localisation est autorisée : <em>Réglages › Confidentialité et sécurité › Service de localisation › Velo Speed</em>, choisissez « Lorsque l'app est active » et activez « Position exacte ». Le signal GPS est meilleur à l'extérieur, à découvert ; il peut falloir quelques secondes au démarrage.</p></details><details><summary>Le compteur se met en pause tout seul</summary><p>C'est la pause automatique : elle s'active quand la vitesse descend sous 3 km/h, pour ne pas compter les arrêts dans votre temps de déplacement. Vous pouvez la désactiver dans les réglages de l'application (roue dentée).</p></details><details><summary>Puis-je verrouiller l'écran pendant une sortie ?</summary><p>Oui. Pendant une sortie en cours, la mesure continue écran verrouillé ou application quittée : l'iPhone affiche l'indicateur bleu de localisation, Android la notification « Sortie en cours ». Par défaut, l'écran reste allumé pendant la sortie ; vous pouvez désactiver « Garder l'écran allumé » dans les Réglages pour économiser la batterie. Pour éviter les appuis accidentels écran allumé, utilisez le cadenas de l'application. Une sortie en pause n'est pas mesurée en arrière-plan.</p></details><details><summary>Mes sorties sont-elles enregistrées ?</summary><p>Oui. Chaque sortie terminée d'au moins 100 mètres est enregistrée sur votre téléphone, dans « Mes sorties » : date, distance, durée, vitesses et type de vélo. Aucune position ni aucun tracé n'est conservé. Vous pouvez supprimer une sortie à tout moment ; désinstaller l'application efface tout l'historique.</p></details><details><summary>Changer de thème ou d'unité</summary><p>Touchez la roue dentée ou l'onglet « Réglages » : thème Sport Performance, Racing ou Night Ride, km/h ou mph, pause automatique et écran allumé. Vos choix sont mémorisés d'une ouverture à l'autre.</p></details></div>
+<h2>Confidentialité</h2><p>VELO SPEED ne collecte aucune donnée. Voir la <a href="confidentialite.html" style="color:var(--g)">politique de confidentialité</a>.</p>
+<div style="height:40px"></div></main>
+<footer><div class="wrap"><span>© 2026 Rodriguez · VELO SPEED</span><span><a href="assistance.html">Assistance</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="mailto:velospeed.app@gmail.com">velospeed.app@gmail.com</a></span></div></footer></body></html>
